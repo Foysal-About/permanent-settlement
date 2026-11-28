@@ -38,10 +38,7 @@
 4. **Results:** Company / Zamindar / Peasant / Society / Overall।
 5. **Conclusion:** Intention vs Outcome — Company লাভবান, কৃষক ক্ষতিগ্রস্ত।
 
-### Short Question এর জন্য (২–৩ লাইন)
-- **Why introduced?** Stability + zamindar investment + loyal class।
-- **Who benefited?** Company + zamindar। **Who suffered?** Ryots।
-- **Main flaw?** Revenue fixed কিন্তু ryot এর সুরক্ষা নেই।
+> Mid এ 10-mark এর long question আসবে — ready answers আছে [exam/01](../exam/01-Likely-Questions-and-Model-Answers.md) এ। প্রতিটা answer এ **intro + 5–7 point + conclusion**, আর ~12–15 মিনিট।
 
 ---
 
@@ -69,4 +66,4 @@
 
 ---
 
-**Prev:** [03-Results-and-Impact](03-Results-and-Impact.md) · **Practice:** [quiz/01-Practice-Questions](../quiz/01-Practice-Questions.md)
+**Prev:** [03-Results-and-Impact](03-Results-and-Impact.md) · **Model answers:** [exam/01](../exam/01-Likely-Questions-and-Model-Answers.md)
